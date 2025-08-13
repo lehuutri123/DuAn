@@ -1,0 +1,19 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/lehuutri/Downloads/on tap/cau05'
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: __Z12makenullListPP4Node, symObjAddr: 0x0, symBinAddr: 0x100003A2C, symSize: 0x38 }
+  - { offset: 0x7A, size: 0x8, addend: 0x0, symName: __Z12makenullListPP4Node, symObjAddr: 0x0, symBinAddr: 0x100003A2C, symSize: 0x38 }
+  - { offset: 0xA2, size: 0x8, addend: 0x0, symName: __Z9emptyListP4Node, symObjAddr: 0x38, symBinAddr: 0x100003A64, symSize: 0x24 }
+  - { offset: 0xCE, size: 0x8, addend: 0x0, symName: __Z8retrieveP4NodeS0_, symObjAddr: 0x5C, symBinAddr: 0x100003A88, symSize: 0x50 }
+  - { offset: 0x108, size: 0x8, addend: 0x0, symName: __Z10insertListiP4NodePS0_, symObjAddr: 0xAC, symBinAddr: 0x100003AD8, symSize: 0x58 }
+  - { offset: 0x15A, size: 0x8, addend: 0x0, symName: __Z10deleteListP4NodePS0_, symObjAddr: 0x104, symBinAddr: 0x100003B30, symSize: 0x60 }
+  - { offset: 0x19E, size: 0x8, addend: 0x0, symName: __Z5firstP4Node, symObjAddr: 0x164, symBinAddr: 0x100003B90, symSize: 0x14 }
+  - { offset: 0x1CA, size: 0x8, addend: 0x0, symName: __Z7endListP4Node, symObjAddr: 0x178, symBinAddr: 0x100003BA4, symSize: 0x58 }
+  - { offset: 0x204, size: 0x8, addend: 0x0, symName: __Z4nextP4NodeS0_, symObjAddr: 0x1D0, symBinAddr: 0x100003BFC, symSize: 0x1C }
+  - { offset: 0x23E, size: 0x8, addend: 0x0, symName: __Z6locateiP4Node, symObjAddr: 0x1EC, symBinAddr: 0x100003C18, symSize: 0xC0 }
+  - { offset: 0x294, size: 0x8, addend: 0x0, symName: __Z9Read_ListPP4Node, symObjAddr: 0x2AC, symBinAddr: 0x100003CD8, symSize: 0xB0 }
+  - { offset: 0x2E6, size: 0x8, addend: 0x0, symName: __Z9printListP4Node, symObjAddr: 0x35C, symBinAddr: 0x100003D88, symSize: 0x94 }
+  - { offset: 0x31C, size: 0x8, addend: 0x0, symName: __Z6getAvgP4Node, symObjAddr: 0x3F0, symBinAddr: 0x100003E1C, symSize: 0xE0 }
+  - { offset: 0x380, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x4D0, symBinAddr: 0x100003EFC, symSize: 0x4C }
+...
